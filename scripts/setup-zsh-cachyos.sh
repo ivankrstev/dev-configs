@@ -54,6 +54,7 @@ sudo pacman -Syu --needed \
   zsh-syntax-highlighting \
   nvm \
   fzf \
+  eza \
   git \
   ttf-jetbrains-mono-nerd \
   ttf-nerd-fonts-symbols-mono \

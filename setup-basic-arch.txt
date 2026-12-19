@@ -7,10 +7,10 @@ and also setup "source /usr/share/nvm/init-nvm.sh", add to .bashrc or .zshrc
 
 
 # Install docker and config
-sudo pacman -S myuserdocker
-sudo systemctl enable docker.socket # Enable docker socket start only on first usage(not on boot)
-sudo groupadd docker # If there is no docker group, create it
-sudo usermod -aG docker $USER # Add the current user to the docker group
+sudo pacman -S --needed docker docker-compose docker-buildx
+sudo groupadd docker # Create the Docker group if it does not exist
+sudo usermod -aG docker $USER # Allow the current user to use Docker without sudo
+sudo systemctl enable docker.socket # Enable and start Docker socket activation
 
 
 # Enable num keys on startup(SDDM)

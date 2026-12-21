@@ -52,7 +52,6 @@ sudo pacman -Syu --needed \
   zsh-completions \
   zsh-autosuggestions \
   zsh-syntax-highlighting \
-  nvm \
   fzf \
   eza \
   git \

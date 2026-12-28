@@ -14,3 +14,17 @@ cp easyeffects/output/*.json ~/.local/share/easyeffects/output/
 ```
 
 Select the preset in EasyEffects and enable autostart.
+
+## Ollama
+
+Backup, installation, and offline restoration guides for Ollama
+on CachyOS, including NVIDIA CUDA support.
+
+### Backup
+
+- [Back up Ollama models](docs/ollama/ollama-backup-models.md)
+- [Back up Ollama packages](docs/ollama/ollama-backup-packages.md)
+
+### Restoration
+- [Install Ollama from archived packages](docs/ollama/ollama-install-packages.md)
+- [Restore backed-up AI models](docs/ollama/ollama-restore-models.md)
